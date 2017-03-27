@@ -1,5 +1,3 @@
-# User Guide
-
 This article provides information on how to use the model. Please note that you must have Netlogo (at least v 5.3.1) to open and use the model.
 
 ## Using the Interface
