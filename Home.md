@@ -18,7 +18,7 @@ Plants randomly die (from natural causes), with a probability that scales down a
 
 1. What Type of Model is this? (WIP)
 2. How the Model Works (WIP)
-3. Variables and Parameters (WIP)
+3. [Variables and Constants](Variables-and-Constants)
 4. [User Guide](User-Guide)
 
 ## Contact Us
