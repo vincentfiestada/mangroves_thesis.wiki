@@ -1,5 +1,3 @@
-# Variables and Constants
-
 This section lists and describes variables and constants used in the model. These are used both in the internal simulation and for data collection.
 
 ### A Note on Units
