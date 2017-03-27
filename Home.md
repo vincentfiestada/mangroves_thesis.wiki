@@ -1,6 +1,6 @@
 # Mangroves Thesis Wiki
 
-This is a proposed stochastic agent-based model of mangrove forest regrowth. In the Philippine coastal areas, mangrove plots are often severely damaged by frequent storms. To effectively guide conservation efforts, data regarding the regeneration behavior of mangrove forests is crucial. This model aims to simulate forest growth and regrowth after storms and supports the simulation of a multi-species mangrove forest in a fragmented habitat.
+This is a proposed stochastic spatially-explicit agent-based model of mangrove forest regrowth. In the Philippine coastal areas, mangrove plots are often severely damaged by frequent storms. To effectively guide conservation efforts, data regarding the regeneration behavior of mangrove forests is crucial. This model aims to simulate forest growth and regrowth after storms and supports the simulation of a multi-species mangrove forest in a fragmented habitat.
 
 ## Fundamentals
 
@@ -16,6 +16,11 @@ Plants randomly die (from natural causes), with a probability that scales down a
 
 ## Wiki Articles
 
-1. How the Model Works
-2. Variables and Parameters
-3. User Guide
+1. What Type of Model is this?
+2. How the Model Works
+3. Variables and Parameters
+4. User Guide
+
+## Contact Us
+
+For any questions, please email [vffiestada@up.edu.ph](mailto:vffiestada@up.edu.ph).
