@@ -23,4 +23,4 @@ Plants randomly die (from natural causes), with a probability that scales down a
 
 ## Contact Us
 
-For any questions, please email [vffiestada@up.edu.ph](mailto:vffiestada@up.edu.ph).
+For any questions, please email [vffiestada@up.edu.ph](mailto:vffiestada@up.edu.ph) or [andrew_lorbis@yahoo.com](andrew_lorbis@yahoo.com).
