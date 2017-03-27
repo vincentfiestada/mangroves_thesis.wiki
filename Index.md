@@ -19,7 +19,7 @@ Plants randomly die (from natural causes), with a probability that scales down a
 1. What Type of Model is this?
 2. How the Model Works
 3. Variables and Parameters
-4. User Guide
+4. [User Guide](User_Guide)
 
 ## Contact Us
 
