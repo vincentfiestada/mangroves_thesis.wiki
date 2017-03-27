@@ -4,7 +4,7 @@ This is a proposed stochastic spatially-explicit agent-based model of mangrove f
 
 ## Fundamentals
 
-Mangrove growth is tracked using a single state variable--the *diameter at breast height* of each mangrove agent. This alone determines the maturity of the plant. Growth (or change in the diameter) occurs according to the equation proposed by [Salmo & Juanico](http://philscitech.org/2015/1/2/019.html), and is primarily influenced by salinity, tidal inundation, competition, and species traits.
+Mangrove growth is tracked using a single state variable--the *diameter at breast height* ![D](http://bit.ly/2n8BQUB) of each mangrove agent. This alone determines the maturity of the plant. Growth (or change in the diameter) occurs according to the equation proposed by [Salmo & Juanico](http://philscitech.org/2015/1/2/019.html), and is primarily influenced by salinity, tidal inundation, competition, and species traits.
 
 Seed dispersal is simulated similar to diffusion, where each patch has a chance of recruiting a new plant. The chance of recruitment is a spatiotemporally colored random variable that "spreads out" from patches with mature trees.
 
